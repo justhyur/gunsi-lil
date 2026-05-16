@@ -1,0 +1,25 @@
+{
+  "name": "@justhyur/lil-calendar",
+  "version": "0.1.0",
+  "description": "Lil Calendar — offline JS package for Gunsi apps. Gregorian ↔ PSC conversion, cycles (Bennu/Mushussu/Utu/Enlil/Lil), solar returns.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".":      "./src/index.lite.js",
+    "./lite": "./src/index.lite.js",
+    "./full": "./src/index.full.js",
+    "./core": "./src/core.js"
+  },
+  "files": [
+    "src",
+    "scripts",
+    "README.md"
+  ],
+  "scripts": {
+    "build:lite": "node scripts/build-lite.mjs",
+    "test": "node test/parity.mjs"
+  },
+  "sideEffects": false,
+  "author": "Hyur (Gunsi Productions OÜ)",
+  "license": "UNLICENSED"
+}

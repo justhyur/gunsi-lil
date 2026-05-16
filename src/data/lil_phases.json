@@ -1,0 +1,98 @@
+{
+  "period": 16288,
+  "gregOffset": -8184,
+  "phases": [
+    {
+      "key": "gur",
+      "from": 0,
+      "to": 9664,
+      "gregFrom": -8184,
+      "gregTo": 1480,
+      "enlilFirst": 0,
+      "enlilLast": 106,
+      "enlilCount": 107,
+      "utuFirst": 0,
+      "utuLast": 307,
+      "utuCount": 308
+    },
+    {
+      "key": "shar",
+      "from": 9664,
+      "to": 11376,
+      "gregFrom": 1480,
+      "gregTo": 3192,
+      "enlilFirst": 107,
+      "enlilLast": 118,
+      "enlilCount": 12,
+      "utuFirst": 308,
+      "utuLast": 359,
+      "utuCount": 52,
+      "subphases": [
+        {
+          "key": "mixing",
+          "from": 9664,
+          "to": 10155,
+          "gregFrom": 1480,
+          "gregTo": 1971,
+          "utuFirst": 308,
+          "utuLast": 322
+        },
+        {
+          "key": "silence",
+          "from": 10155,
+          "to": 11376,
+          "gregFrom": 1971,
+          "gregTo": 3192,
+          "utuFirst": 323,
+          "utuLast": 359
+        }
+      ]
+    },
+    {
+      "key": "bur",
+      "from": 11376,
+      "to": 14712,
+      "gregFrom": 3192,
+      "gregTo": 6528,
+      "enlilFirst": 119,
+      "enlilLast": 136,
+      "enlilCount": 18,
+      "utuFirst": 360,
+      "utuLast": 459,
+      "utuCount": 100,
+      "subphases": [
+        {
+          "key": "active",
+          "from": 11376,
+          "to": 14118,
+          "gregFrom": 3192,
+          "gregTo": 5934,
+          "utuFirst": 360,
+          "utuLast": 441
+        },
+        {
+          "key": "silence_bur",
+          "from": 14118,
+          "to": 14712,
+          "gregFrom": 5934,
+          "gregTo": 6528,
+          "utuFirst": 442,
+          "utuLast": 459
+        }
+      ]
+    },
+    {
+      "key": "shed",
+      "from": 14712,
+      "to": 16288,
+      "gregFrom": 6528,
+      "gregTo": 8104,
+      "enlilFirst": 137,
+      "enlilLast": 153,
+      "enlilCount": 17,
+      "utuFirst": 460,
+      "utuLast": 507,
+      "utuCount": 48
+    }
+  ]
+}
